@@ -1,0 +1,3 @@
+// TextField
+to type something as like google searching box
+CustomTextFieldName.text
