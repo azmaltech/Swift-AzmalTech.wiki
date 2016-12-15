@@ -1,0 +1,3 @@
+keyboard Disappear
+Disappear keyboard by clicking Button
+self.CustomTextFieldName.resignFirstResponder()
