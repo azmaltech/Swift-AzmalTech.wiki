@@ -1,0 +1,3 @@
+keyboard Appear
+Simulator -> Hardware -> Keyboard -> Toggle Software Keyboard
+or Command + K
