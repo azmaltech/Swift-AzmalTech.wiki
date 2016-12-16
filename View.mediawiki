@@ -25,13 +25,18 @@ in update frames select items of new constraints.
 add 4 constraints
 
 note : if you find some red color  view
+
 resolve auto layout issues
 click -> all views in view controller -> Update Frames
+
 Note: if find something wrong 
+
 click -> all views in view controller -> Clear Constraints
 
 in Identity inspector, class change to customView
+
 Note : if you can change anything
+
 click -> product from manu -> Clean 
 again click -> product -> build
 
