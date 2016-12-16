@@ -1,0 +1,1 @@
+Editor -> Resolve Auto Layout issues -> Reset to Suggested constrains
