@@ -1,0 +1,3 @@
+stepper almost works like slider, but looks as different.
+
+so please looks to slider post
