@@ -1,0 +1,13 @@
+/*
+
+select all except view
+
+click Editor  Manu -> Embed In -> Scroll view
+
+select scroll view and outlets delegate attach to view controller
+
+select button
+
+click Editor -> Resolve auto layout issues ->  all view in view controller -> Reset to suggested constraits
+
+*/
