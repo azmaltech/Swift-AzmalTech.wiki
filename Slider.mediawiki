@@ -1,0 +1,5 @@
+at first select slider in storyboard, put minimum and maximum value of slider in attribute-inspector.
+
+in customViewController.swift  , inside action slider
+
+customLabelName.text = String(Int(sender.value))
