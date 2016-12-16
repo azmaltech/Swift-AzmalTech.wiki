@@ -1,0 +1,3 @@
+Command + Shift + 3 = for full screenShot
+
+Command + Shift + 4 = for selecting Area
