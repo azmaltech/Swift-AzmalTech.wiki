@@ -16,7 +16,7 @@ class ViewController: UIViewController {
   
   override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
     
-    let destViewController: SecondViewController = segue.destination as! SecondViewController
+    let destViewController = segue.destination as! SecondViewController
     destViewController.labelText = textField.text
   }
 }
