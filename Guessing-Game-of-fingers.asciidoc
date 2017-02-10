@@ -1,0 +1,52 @@
+ 
+import UIKit
+
+class ViewController: UIViewController {
+
+@IBOutlet weak var typeYnameAAtextField: UITextField!
+
+@IBAction func guessAAbutton(sender: AnyObject) {
+
+let diceRoll = String(arc4random_uniform(6))
+
+if typeYnameAAtextField.text == ""{
+
+print_label.text = "Enter your number please"
+
+}else{
+
+if diceRoll == typeYnameAAtextField.text {
+
+print_label.text = "your  are right "
+
+}else{
+
+print_label.text = "your are wrong"
+
+}
+
+}
+
+}
+
+@IBOutlet weak var print_label: UILabel!
+
+override func viewDidLoad() {
+
+super.viewDidLoad()
+
+// Do any additional setup after loading the view, typically from a nib.
+
+}
+
+override func didReceiveMemoryWarning() {
+
+super.didReceiveMemoryWarning()
+
+// Dispose of any resources that can be recreated.
+
+}
+
+}
+
+screen-shot-2016-10-04-at-7-53-25-am
