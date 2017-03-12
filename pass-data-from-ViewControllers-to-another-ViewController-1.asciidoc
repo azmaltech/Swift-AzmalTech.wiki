@@ -10,6 +10,7 @@ class ViewController: UIViewController {
   
   
   override func viewDidLoad() {
+
     super.viewDidLoad()
     
   }
@@ -33,6 +34,7 @@ class SecondViewController: UIViewController {
   var labelText: String!
   
   override func viewDidLoad() {
+
     super.viewDidLoad()
     
   previewLabel.text = labelText
