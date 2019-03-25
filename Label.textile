@@ -1,7 +1,0 @@
-Label
-Display text, two type of label have. Normal display label after click Button display label.
-as yahoo and Google is normal Display, this code must have to put in button funtion
-
-CustomLabelName.text
-after click button display
-CustomLabelName.text = “hello ” + CustomTextFieldName.text + “!”
