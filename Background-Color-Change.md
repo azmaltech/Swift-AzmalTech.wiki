@@ -1,1 +1,0 @@
-![](https://azmalios.files.wordpress.com/2016/11/b-g-c.png?w=604)
