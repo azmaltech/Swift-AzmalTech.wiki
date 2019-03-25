@@ -1,5 +1,0 @@
-background color change-
-view.backgroundColor = UIColor.darkGray
-
-border color make -
- view.layer.borderWidth = 2.0
